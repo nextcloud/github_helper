@@ -1,6 +1,6 @@
 {
     "require": {
-        "symfony/console": "^8.1",
+        "symfony/console": "^8.2",
         "knplabs/github-api": "^3.16",
         "guzzlehttp/guzzle": "^8.5"
     },
